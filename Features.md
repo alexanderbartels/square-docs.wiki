@@ -1,14 +1,43 @@
 ## i18n
 
-`square-docs` supports i18n for web and pdf outputs. Simply add the used languages to confgiuration:
+### Configure Locales
+
+`square-docs` supports i18n for web and pdf outputs. Simply add the used languages to your configuration:
 
 ```js
 // .square-docs.config.js
 module.exports = {
    // ...
 
-   languages: ['de', 'en'],
+   i18n: {
+      locales: ['de', 'en'],
+      defaultLocale: 'de'
+   }
 };
 ```
 
-The language can be configured using 
+The locales can also be configured to use the country and language code:
+
+```js
+// .square-docs.config.js
+module.exports = {
+   // ...
+
+   i18n: {
+      locales: ['de-de', 'gb-en'],
+      defaultLocale: 'de-de'
+   }
+};
+```
+
+### Content
+
+The locale must be added to the file name. It follows the following schema: `file-name.[locale].md`
+
+Example for an index file in german and english:
+
+```
+index.de.md // <- german variant 
+index.en.md // <- english variant
+```
+
