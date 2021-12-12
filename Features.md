@@ -1,3 +1,21 @@
+## Scaffolding Your Square Docs Project 
+
+With NPM:
+
+```sh
+$ npm init square-docs@latest
+```
+
+With Yarn:
+
+```sh
+$ yarn create square-docs
+```
+
+Then follow the prompts!
+
+**TODO:** Support templates
+
 ## i18n
 
 ### Configure Locales
