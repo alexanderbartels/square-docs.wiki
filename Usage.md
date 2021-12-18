@@ -40,3 +40,10 @@ module.exports = {
    plugins: [ /* ... */ ],
 };
 ```
+
+
+## Write your Docs using Ulysses
+
+Our goal is to support a workflow as documented here: https://help.ulysses.app/integrations/create-beautiful-presentations-deckset
+
+TODO: write docs.
